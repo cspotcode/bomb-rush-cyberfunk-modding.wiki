@@ -5,7 +5,7 @@ WRT custom maps in the taxi menu, I think this is do-able.
 
 To do the actual map switching, can be the existing custom map mechanism, or if we want to play by the vanilla game's rules:
 
-Hook `BaseModule.SwitchStage` to construct a custom subclass of `SwitchStageInstruction` or `ASceneSetupInstruction`
+- Hook `BaseModule.SwitchStage` to construct a custom subclass of `SwitchStageInstruction` or `ASceneSetupInstruction`
 
 It looks like stage switching is generic, powered by `ASceneSetupInstruction` objects
 So if we implement our own subclass, we can load stages from custom asset bundles.
